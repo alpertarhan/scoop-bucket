@@ -1,12 +1,12 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Local messaging between coding agents across harnesses",
   "homepage": "https://github.com/alpertarhan/agent-mesh",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/alpertarhan/agent-mesh/releases/download/v1.3.0/agm_windows_amd64.zip",
-      "hash": "923571a02c6386b2ec2a3f7dd34bc9091b067b3966f22c706caf8cb981e499e1"
+      "url": "https://github.com/alpertarhan/agent-mesh/releases/download/v1.4.0/agm_windows_amd64.zip",
+      "hash": "660e4976fae62964144a4765cddb4257d33f5a943e025d0dc79c888d0118bc38"
     }
   },
   "bin": "agm.exe",
